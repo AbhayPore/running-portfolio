@@ -1,7 +1,7 @@
 [
   {
     "id": 21209865743,
-    "day": "Today",
+    "day": "Yesterday",
     "title": "Morning Run",
     "distance": "5.0 km",
     "distanceMeters": 5047,
@@ -17,7 +17,7 @@
   },
   {
     "id": 21196343800,
-    "day": "Yesterday",
+    "day": "2 days ago",
     "title": "Morning Run",
     "distance": "0.3 km",
     "distanceMeters": 330,
@@ -33,7 +33,7 @@
   },
   {
     "id": 21196344024,
-    "day": "Yesterday",
+    "day": "2 days ago",
     "title": "Morning Run",
     "distance": "10.0 km",
     "distanceMeters": 10009,
@@ -49,7 +49,7 @@
   },
   {
     "id": 21172723769,
-    "day": "3 days ago",
+    "day": "4 days ago",
     "title": "Morning Run",
     "distance": "1.3 km",
     "distanceMeters": 1278,
@@ -65,7 +65,7 @@
   },
   {
     "id": 21172723773,
-    "day": "3 days ago",
+    "day": "4 days ago",
     "title": "Morning Run",
     "distance": "1.2 km",
     "distanceMeters": 1152,
@@ -81,7 +81,7 @@
   },
   {
     "id": 21160587087,
-    "day": "4 days ago",
+    "day": "5 days ago",
     "title": "Morning Run",
     "distance": "17.1 km",
     "distanceMeters": 17145,
