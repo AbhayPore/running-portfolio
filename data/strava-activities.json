@@ -1,7 +1,23 @@
 [
   {
-    "id": 21232609613,
+    "id": 21244746366,
     "day": "Today",
+    "title": "Morning Run",
+    "distance": "8.0 km",
+    "distanceMeters": 8008,
+    "pace": "6:29/km",
+    "effort": 34,
+    "type": "Run",
+    "date": "2026-12-06T07:26:08Z",
+    "map": {
+      "summaryPolyline": "cibpBswibMXBvBZz@R\\BVHRLNBX?XCPEVQXGHMFUXu@h@}AZe@JWV}@d@eCRc@NIR@VBzB`@j@NhC^JCFIDQBg@HMJEP@`Cd@lBPz@?b@GNKFSHsAJONCf@HxA@^BtAh@`BVDDDLIt@APFHPDd@AxCB~@Eb@Ul@w@HCF?JDr@j@x@\\rA^pAHh@L~@Td@Tj@PjAd@n@Nh@\\tAl@lAdAj@l@fA|Az@dBv@bDTfBLtCE~AGr@WtAY|@m@zAm@hAQZ_@b@{@|@eA~@QNiB~@y@NgA^uAZOBm@BMD[ZET?lBGx@Hd@D~@IrAFbAMr@CFC?EEAOAoBB_@A{@B]BuDB]EYKKYQWe@QO{@OeA]{Ac@YOAIHEL@r@PdA^z@Rr@VF@JEf@_@HUGgAMsAOaA@MBCFDDJZlBBpAFl@DLRRPZPFPAtB_@pA_@v@]nBqAn@s@|@q@|@yAh@aAb@eAb@aBD[JyA@uBKkBSwAS}@k@iB[q@c@w@}@aAW_@i@i@s@k@_Ao@o@[]Ic@QiAWmAo@eB[kCs@w@_@a@Yo@]E?EBS^WZUNMDs@Di@@iBCa@GUSQJSBAEL}@CUKI_BSuAc@kAE[?k@GQDEJ?fAGXONYFcAA_AEcAOoB_@UCKDEFI|@IHI?kEg@cBc@q@EM@GBGNCp@ObAC^[xASd@eAfBMVIh@GH[Ng@Bc@TQ@i@Im@Ui@Es@Oi@Aa@I",
+      "resourceState": 2
+    },
+    "url": "https://www.strava.com/activities/21244746366"
+  },
+  {
+    "id": 21232609613,
+    "day": "Yesterday",
     "title": "Morning Run",
     "distance": "32.1 km",
     "distanceMeters": 32143,
@@ -17,7 +33,7 @@
   },
   {
     "id": 21209865743,
-    "day": "2 days ago",
+    "day": "3 days ago",
     "title": "Morning Run",
     "distance": "5.0 km",
     "distanceMeters": 5047,
@@ -33,7 +49,7 @@
   },
   {
     "id": 21196343800,
-    "day": "3 days ago",
+    "day": "4 days ago",
     "title": "Morning Run",
     "distance": "0.3 km",
     "distanceMeters": 330,
@@ -49,7 +65,7 @@
   },
   {
     "id": 21196344024,
-    "day": "3 days ago",
+    "day": "4 days ago",
     "title": "Morning Run",
     "distance": "10.0 km",
     "distanceMeters": 10009,
@@ -65,7 +81,7 @@
   },
   {
     "id": 21172723769,
-    "day": "5 days ago",
+    "day": "6 days ago",
     "title": "Morning Run",
     "distance": "1.3 km",
     "distanceMeters": 1278,
@@ -81,7 +97,7 @@
   },
   {
     "id": 21172723773,
-    "day": "5 days ago",
+    "day": "6 days ago",
     "title": "Morning Run",
     "distance": "1.2 km",
     "distanceMeters": 1152,
@@ -97,7 +113,7 @@
   },
   {
     "id": 21160587087,
-    "day": "6 days ago",
+    "day": "29 Nov 2026",
     "title": "Morning Run",
     "distance": "17.1 km",
     "distanceMeters": 17145,
@@ -222,21 +238,5 @@
       "resourceState": 2
     },
     "url": "https://www.strava.com/activities/21065581306"
-  },
-  {
-    "id": 21053687237,
-    "day": "20 Nov 2026",
-    "title": "Morning Run",
-    "distance": "15.2 km",
-    "distanceMeters": 15205,
-    "pace": "5:19/km",
-    "effort": 79,
-    "type": "Run",
-    "date": "2026-11-20T05:21:55Z",
-    "map": {
-      "summaryPolyline": "uibpBwwibMdFz@^Bh@N^F^Cf@WFADFIDw@Nk@?q@Oe@Io@QiAIq@QiFc@gAQeACq@@eBY_@MG?DD|AJt@NhBH^FbBT`A?|@FlGbAx@RN?NAZUF?DDCFIBa@D[?cAUwASoBY{AOiAScAK}@CkAOmAEk@Kq@Gc@IFFNDl@@nAPdBJ|BXz@FZCxALf@J~ATdDn@RAd@UJBCHODa@B_@?aAUe@G_AQkH}@qAKo@IuBIe@Ie@Cg@MG?@BND`AFr@Jv@F~@FnCZx@@rAH`Er@~@L|@PLAVMFCZCB?BDOFs@H]?}@SqASaIcAqGg@kAMWGI?DDTDl@BdAPV?fBNh@JbBL`A?lAJnHpARCf@WH@AHUHe@DU?gAUwAWwGy@qE_@u@AqBYYKC?HH`@Ld@?x@Ln@BjALvA@~@Ff@Hz@HtAP`AR~Cb@v@Fh@QN?FF@HCVWj@_@lA{@`CSXSFaAM}@B[AoC_@oAWwAIsAMg@Is@Ek@IUIs@IkCCk@GoAIMGGG[w@IM}Am@eBk@OMOa@GGO?cBb@sEzA}D|@uBl@_Cx@eCr@i@RQJe@Rq@PgCl@yAViCj@oAPiF|@yB\\UCMIa@g@{@y@q@k@y@k@wCwCs@c@eA]s@g@]OIUEqAIo@GOQOWGuAI{AQsJi@wAGuIKqAHgCl@uB\\}Cl@yBr@u@Pi@DiB\\q@Fo@?m@Fa@HsBp@}FtB{DfAqAf@gBf@iAXuDhAmBf@s@V_@TE?AA?IHSXa@RMv@]vEsArGaBpBo@vFmBpBy@xAg@h@K`AMh@MvGgApAW|AQvCg@xA_@`AOd@Mj@UPCP@`@LVBzBF`C?lABvCN`B@fAJv@CPBb@PPDlBPdADNBPNJ\\RrDJZb@ZlAb@p@b@bB|AbAjAl@Z\\VrBjBPHJ@^EdMyB\\KtAk@|Bs@vA_@~Ae@bBo@bCo@bAUrBo@rB_@nBm@zBu@PEl@ClAYJ@JDVd@NLrCjAx@j@TJTVNF|CXx@@lBL`CVzCf@dAFnCTpBVrALHEHO^yAp@qB^q@De@AIGAs@V]@WCm@Qa@G",
-      "resourceState": 2
-    },
-    "url": "https://www.strava.com/activities/21053687237"
   }
 ]
