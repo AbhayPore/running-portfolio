@@ -1,7 +1,23 @@
 [
   {
+    "id": 21337883899,
+    "day": "Today",
+    "title": "Morning Run",
+    "distance": "10.3 km",
+    "distanceMeters": 10285,
+    "pace": "5:53/km",
+    "effort": 53,
+    "type": "Run",
+    "date": "2026-12-14T05:55:11Z",
+    "map": {
+      "summaryPolyline": "uibpBaxibMPFl@Jt@F~@T~@L`AXz@Cd@QDDGHOBs@JU@eAYm@GcAQqD_@eB_@s@Gi@Cs@M_AKYI_A?o@GW?`@NnADTDpAAt@DtB^^BNC`@JvAJdDl@t@H^NRBb@BPG\\QFADBCFSF]Fa@@aAWy@I_AQk@EcB]eEc@eBM_AE[Ec@Ic@Ci@IABBBNDfBNl@Bp@Cv@Dr@PhANn@?ZHrAJdDl@j@Hl@Pl@DPE\\SFAF@AFIDq@LW@aAYeDa@gCc@cD]oEY[I_AGGCEENJl@NbBHx@Ad@@\\BnB\\RB^A\\H`AFlAPpAXbANp@RX@V?LEXQHADBCFMDw@JO?aAYw@Im@K_AKsB_@_@A{C_@}CS]KW?u@E]GGIPLPDjBRX@f@Cv@BnCb@d@?d@JbAHdALxAZv@Jx@Tj@@LE^SH@AFKFi@H_@@gAY]CaAQeAMmB[cD_@}CUs@CcBUYIZLp@Fh@Hn@Fn@CvAHl@Nt@Jt@BXDfAHnARbB\\t@J\\LRBj@@h@YH@?FKDo@JW@kAYiAO]G}@KiB[s@G_BSmFa@aAKo@MDDRFl@DbAN^@f@C~@D`C`@n@?`@HxALv@LfAVhANv@Rh@@j@YF?BDIFe@J[BO?s@ScC_@q@G}A[aD]kDW}BUi@IAIG?HN\\DnBRbAAt@D~B^r@@^HlAJ|@N~AZv@Jt@R\\@LAh@WJ@?FKDq@J[@w@UgEm@sAUg@EqC[{DWq@Ku@GYKZLnBV`@@^C~@B`C`@ZBZAl@JdAHbCd@hANt@Tl@@l@YJ@EHIDo@HU@SEo@Qo@G}@Q",
+      "resourceState": 2
+    },
+    "url": "https://www.strava.com/activities/21337883899"
+  },
+  {
     "id": 21314370905,
-    "day": "Yesterday",
+    "day": "2 days ago",
     "title": "Morning Run",
     "distance": "16.3 km",
     "distanceMeters": 16314,
@@ -17,7 +33,7 @@
   },
   {
     "id": 21292258934,
-    "day": "3 days ago",
+    "day": "4 days ago",
     "title": "Morning Run",
     "distance": "10.4 km",
     "distanceMeters": 10404,
@@ -33,7 +49,7 @@
   },
   {
     "id": 21267563231,
-    "day": "5 days ago",
+    "day": "6 days ago",
     "title": "Morning Run",
     "distance": "10.0 km",
     "distanceMeters": 10042,
@@ -222,21 +238,5 @@
       "resourceState": 2
     },
     "url": "https://www.strava.com/activities/21077970974"
-  },
-  {
-    "id": 21077796532,
-    "day": "22 Nov 2026",
-    "title": "Federal Bank Half Marathon",
-    "distance": "21.3 km",
-    "distanceMeters": 21305,
-    "pace": "4:41/km",
-    "effort": 90,
-    "type": "Run",
-    "date": "2026-11-22T05:00:11Z",
-    "map": {
-      "summaryPolyline": "wldpBa}qaMCqC]kDOmDAy@MgAEs@IQKCWHQP[d@c@z@]j@QTYT{A`AgAj@q@f@oCbBgAv@gAp@gBlAcGvD_WjPoK|GyBzA{DbCeAt@aCzAkCjBaDnBwDfCo@f@iAp@gAz@qBpAe@b@w@h@{AjAmEpCSBgBh@}HjCgAZ{Bv@iFzAiDfA}@P_@DgFL_@HWJQRQRIXIf@[\\i@xDKh@Qh@WZc@ZyNfIoFhEs@t@{@p@wChCgDnDsCbDmAnAwAnAsB`CeDlDsB`CgObPuGrHkAdBaCvD}DjIgApCkDtHeAxAkB|BgA`BaAjAcOzMsClC_BtAQRc@n@i@P{A|@gBv@mBfAiRtJkDnBeDrByNtImBdAwA`AiAnA]f@e@d@o@bA{AdBsBtC_CzCoCtDwBhCLWjA{AtFgH`@o@j@q@nAiBjBwB|CaEx@s@fBcAhBkAfEcCvDaCtBkAr@e@jF{CrBgA~@c@rAu@pBaA~JgF|@_@vAy@XU^o@n@[v@s@nAcApIaI~HaHp@{@lAmBnB{Bp@eA`@w@vAiDx@gBfAoCfEuIdDkFx@eAfBmBjEiFdAiA~FcGvB_CvLwMv@aAjEiEtDaEjFwEdBuA~CwCrCuAdEeCbDgB`@URQR[N_@XmBd@}Br@}AVW`@Sl@KxBC~BIRC~FkB`B_@jAg@jBm@ZIlAa@nA]dA]tDuAn@QjAa@vAq@hBoAvAgAh@i@dCgB`C_BvB}ApGgEzBaB|CiBb@_@j@]j@c@d@UvBsA`BiAbAm@hBqAdIgFlA{@vA{@|NsJ|@o@|FqDpAaAd@U`BiAj@a@v@g@nA}@bAi@tBsA\\]n@eAr@_A\\SXIHBBJ@xAVpFZzDDfD",
-      "resourceState": 2
-    },
-    "url": "https://www.strava.com/activities/21077796532"
   }
 ]
