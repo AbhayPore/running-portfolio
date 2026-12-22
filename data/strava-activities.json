@@ -1,5 +1,21 @@
 [
   {
+    "id": 21427312352,
+    "day": "Today",
+    "title": "Morning Run",
+    "distance": "5.1 km",
+    "distanceMeters": 5092,
+    "pace": "5:38/km",
+    "effort": 43,
+    "type": "Run",
+    "date": "2026-12-22T08:20:14Z",
+    "map": {
+      "summaryPolyline": "qibpBywibMvCl@nAP`@DXLNDd@?n@WLCBBIHg@NUBU?e@Ge@OaB[uAOe@Au@QsDa@mBOw@?qAQ{@SE@DBHBbAAhAHb@A|ADh@Nt@Fr@L^Bv@TnBTfB\\l@@~@XL?NCj@WHABBKLYLSDY?}B[o@OeAK}@QaCY}@Ss@GiACk@K]DOAgCe@E?ADFHVDnAC`@@vCLrARdAFf@JzBZr@PhAPjB`@X?ZIVMHABBEH[NWBa@@[Ge@Qs@Cs@Os@Ey@QkAQkEk@o@K[CkA@c@McAISGG?CBDHVD`BA`ABlA@fDTfA\\bC`@|B`@hAVR@PCp@UFDGFi@NQBQAg@Ie@Oi@Cg@K_AK{AYeHw@}AG_AImAQG?A@RDr@?rAFp@FfA@",
+      "resourceState": 2
+    },
+    "url": "https://www.strava.com/activities/21427312352"
+  },
+  {
     "id": 21405298804,
     "day": "2 days ago",
     "title": "Morning Run",
@@ -222,21 +238,5 @@
       "resourceState": 2
     },
     "url": "https://www.strava.com/activities/21172723769"
-  },
-  {
-    "id": 21172723773,
-    "day": "30 Nov 2026",
-    "title": "Morning Run",
-    "distance": "1.2 km",
-    "distanceMeters": 1152,
-    "pace": "9:09/km",
-    "effort": 20,
-    "type": "Run",
-    "date": "2026-11-30T08:21:51Z",
-    "map": {
-      "summaryPolyline": "ae_pBqjibMXjC?~@Bb@K|A@RM|@Qz@MZHV?HaArBm@v@S`@iA`Ai@h@o@f@m@Vg@Xy@P{@b@W@eAZiADe@^EN",
-      "resourceState": 2
-    },
-    "url": "https://www.strava.com/activities/21172723773"
   }
 ]
