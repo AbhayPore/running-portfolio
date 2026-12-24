@@ -1,7 +1,7 @@
 [
   {
     "id": 21427312352,
-    "day": "Yesterday",
+    "day": "2 days ago",
     "title": "Morning Run",
     "distance": "5.1 km",
     "distanceMeters": 5092,
@@ -17,7 +17,7 @@
   },
   {
     "id": 21405298804,
-    "day": "3 days ago",
+    "day": "4 days ago",
     "title": "Morning Run",
     "distance": "25.2 km",
     "distanceMeters": 25236,
@@ -33,7 +33,7 @@
   },
   {
     "id": 21405298781,
-    "day": "3 days ago",
+    "day": "4 days ago",
     "title": "Morning Run",
     "distance": "0.1 km",
     "distanceMeters": 68,
@@ -49,7 +49,7 @@
   },
   {
     "id": 21373308712,
-    "day": "6 days ago",
+    "day": "17 Dec 2026",
     "title": "Morning Run",
     "distance": "5.1 km",
     "distanceMeters": 5061,
