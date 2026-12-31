@@ -1,7 +1,23 @@
 [
   {
+    "id": 21529244929,
+    "day": "Today",
+    "title": "Morning Run",
+    "distance": "36.0 km",
+    "distanceMeters": 36016,
+    "pace": "5:38/km",
+    "effort": 72,
+    "type": "Run",
+    "date": "2026-12-31T04:31:14Z",
+    "map": {
+      "summaryPolyline": "mo_pB_sebMt@pBz@~@vAt@bBTxA?dBa@lCgC`@{ALwBcA}DuAuAsAk@iBSeBH{CbByAbDBxD|@~Bn@p@xAx@lATfBBvAWrCsB~@wCB}ASwAg@wA}@gAsCmA_BImBTqAp@oAtA{@jDZhDt@`BhAbAtAh@|BNjDw@tBaC`@gBAqCcA{CeDqBaEIuCvAcB~CA`EhAvChA~@~Al@jDDxAa@pA_AvA}C@uDgAwCeDoBaEEwC|A}AbD@|DhApC~CfBtDFxAa@nA}@t@eAd@kBFkBSuAg@wAeAmAcDkAyDPyC|Bq@fBMxAJtBh@xAdCbCrDf@vCk@nA}@x@sAb@gB?}BoAoDgAaAaBo@cEA_DlBsAlDLtDz@pBx@x@|At@`BPzAC~Aa@dCgCd@{AFmBy@{DuC}B}C_@uCj@gChCk@dDZvCp@zA`A~@jBt@bE?fA]zAkAlAaDFmBW}Ag@sAiAoA}CcA{DP_BbA_AhAu@lD`@lDn@rAjAbArAh@~ALtACbBg@vAiAr@uA^yD{@oDqAuAoAm@cCWsCb@}AhAn@\\i@Uo@d@uApDyJQXkYPc@~IDjAQ~@XnCFjCq@rAbAjEQ|@TfINfA^pAvAd@`CMlLWdEQPwNUcAqDcA{AoBmAgCWwB\\kCdBoBnEsHMmFT?tE`AbIN|DXXlB?TZ[rOl@hBtHa@xI{Afb@oLZoDHcOjBqY{PsNkQ[_J{AyVzAOh@nAzXt@rHpB?RQX{XNc@|JN|@MhEVhAo@t@G|AhAjEKx@TjHDxCnA`ArCUxQ[hA{NQwBgGiDkBwDDmB|@cAdA}@zBKjAJ|B^rAnA|AxAt@vBXpBK`By@Wc@d@`@j@g@jA}BRuBGiBq@}Ay@mAkBiAuCSsCj@iBbBgB~DaNOw@RjAhUXd@nBFT^FvDa@bIj@xBpHYvJgBla@kL`@eD?iMpBq[eOmMcA_@oQc@uJwA_VdBvAl]d@|DfOPvBkEwBlEyJOKiBb@sVNYvHNtBOx@X~C?rBs@fBdAxCBn@Sx@XdHFfCv@tAnCKpSM`@cAp@a@zQuBNqT]?vBp@dBaA|BWfGyInBsGP[_@UiB\\iNS]mBES]aAkMOqGjPVn@|C`AdBvBpA|BVrC[v@k@Wa@b@^p@o@rAgDAoCi@oB}AoBkCy@cBG}Bf@{AdAs@~@eA|CcKQ`@wYXU~ACoBb@K~M",
+      "resourceState": 2
+    },
+    "url": "https://www.strava.com/activities/21529244929"
+  },
+  {
     "id": 21504870592,
-    "day": "Yesterday",
+    "day": "2 days ago",
     "title": "Morning Run",
     "distance": "10.0 km",
     "distanceMeters": 10006,
@@ -17,7 +33,7 @@
   },
   {
     "id": 21459930611,
-    "day": "5 days ago",
+    "day": "6 days ago",
     "title": "Morning Run",
     "distance": "10.0 km",
     "distanceMeters": 10014,
@@ -222,21 +238,5 @@
       "resourceState": 2
     },
     "url": "https://www.strava.com/activities/21209865743"
-  },
-  {
-    "id": 21196343800,
-    "day": "2 Dec 2026",
-    "title": "Morning Run",
-    "distance": "0.3 km",
-    "distanceMeters": 330,
-    "pace": "6:49/km",
-    "effort": 20,
-    "type": "Run",
-    "date": "2026-12-02T06:00:21Z",
-    "map": {
-      "summaryPolyline": "",
-      "resourceState": 2
-    },
-    "url": "https://www.strava.com/activities/21196343800"
   }
 ]
